@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#3A345B"              # Jacarta: tombol, slider, menu terpilih
+backgroundColor = "#F0F9F8"           # Candy Floss: latar halaman
+secondaryBackgroundColor = "#BED1E3"  # Polar Sky: kotak input, expander
+textColor = "#3A345B"                 # teks gelap senada judul
+
+# Font: judul Poppins, teks lain Inter
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+headingFont = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap"
+
+[theme.sidebar]
+backgroundColor = "#3A345B"           # sidebar Jacarta
+textColor = "#FFFFFF"                 # teks sidebar putih
+secondaryBackgroundColor = "#4A4470"  # kotak filter di sidebar sedikit lebih terang
+
+[server]
+headless = true
+
+[browser]
+gatherUsageStats = false
